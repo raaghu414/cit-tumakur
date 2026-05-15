@@ -22,7 +22,7 @@ router.post('/', async (req, res) => {
   const { skills, text, topN } = req.body || {};
   let candidateSkills = skills;
 
-  if (!candidateSkills || !Array.isArray(candidateSkills) || candidateSkills.length === 0) {
+  if (!candidateSkills || !Array.isArray(candidateSkills)) {
     if (!text) return res.status(400).json({ error: 'Provide `skills` or `text` in body' });
     const ai = await analyzeResume(text);
     candidateSkills = ai.skills || [];

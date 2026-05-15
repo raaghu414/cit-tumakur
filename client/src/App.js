@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import Auth from './Auth';
-import Upload from './Upload';
+import Dashboard from './Dashboard';
 import './App.css';
 
 export default function App() {
@@ -23,7 +23,7 @@ export default function App() {
           <div style={{ marginBottom: 24, textAlign: 'center' }}>
             <button onClick={handleLogout} className="btn-secondary">Logout</button>
           </div>
-          <Upload token={token} />
+          <Dashboard token={token} />
         </div>
       )}
     </div>

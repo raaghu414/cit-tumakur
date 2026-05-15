@@ -403,3 +403,134 @@ input[type="file"]:hover {
     padding: 20px;
   }
 }
+
+/* DASHBOARD & TABS */
+.dashboard {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+.tab {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid transparent;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+
+.tab:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.tab.active {
+  background: white;
+  color: #667eea;
+  border-color: white;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tab-content {
+  background: transparent;
+}
+
+/* AI COACH */
+.coach-container {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.15);
+}
+
+.coach-container h2 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 16px;
+}
+
+.coach-form {
+  padding: 0;
+  box-shadow: none;
+  background: transparent;
+  margin-bottom: 0;
+}
+
+.question-select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  background: white;
+}
+
+.coach-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.coach-form textarea:focus,
+.question-select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.coach-result {
+  margin-top: 30px;
+  background: linear-gradient(135deg, #f5f7ff 0%, #f0e8ff 100%);
+  border-left: 4px solid #667eea;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.coach-result h3 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.coach-result h4 {
+  color: #555;
+  margin: 15px 0 10px;
+}
+
+.score-container {
+  margin-bottom: 20px;
+}
+
+.score-label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.ideal-answer-section {
+  margin-top: 20px;
+  padding: 15px;
+  background: #e0f2fe;
+  border-left: 4px solid #0284c7;
+  border-radius: 0 8px 8px 0;
+}
+
+.ideal-answer-section h4 {
+  color: #0284c7;
+  margin-top: 0;
+}

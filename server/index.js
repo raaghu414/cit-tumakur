@@ -17,6 +17,7 @@ if (!fs.existsSync(uploadsDir)) fs.mkdirSync(uploadsDir, { recursive: true });
 const uploadRouter = require('./routes/upload');
 const matchRouter = require('./routes/match');
 const authRouter = require('./routes/auth');
+const coachRouter = require('./routes/coach');
 const mongoose = require('mongoose');
 
 // connect to MongoDB
@@ -28,6 +29,7 @@ mongoose.connect(mongoUri, { useNewUrlParser: true, useUnifiedTopology: true })
 app.use('/api/auth', authRouter);
 app.use('/api/upload', uploadRouter);
 app.use('/api/match', matchRouter);
+app.use('/api/coach', coachRouter);
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
