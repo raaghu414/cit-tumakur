@@ -1,5 +1,7 @@
 # 🚀 Resume Analyzer & Job Matcher
 
+**[Live Demo Link](https://stupid-falcons-occur.loca.lt)**
+
 An AI-powered full-stack web application that analyzes resumes, extracts skills, scores them, and matches them with job opportunities. Built with React, Node.js, Express, and MongoDB.
 
 ## 🎯 Features
