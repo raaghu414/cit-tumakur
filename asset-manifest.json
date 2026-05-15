@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cit-tumakur/static/css/main.51c15ddd.css",
+    "main.js": "/cit-tumakur/static/js/main.8d34c2b9.js",
+    "index.html": "/cit-tumakur/index.html",
+    "main.51c15ddd.css.map": "/cit-tumakur/static/css/main.51c15ddd.css.map",
+    "main.8d34c2b9.js.map": "/cit-tumakur/static/js/main.8d34c2b9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.51c15ddd.css",
+    "static/js/main.8d34c2b9.js"
+  ]
+}
