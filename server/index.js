@@ -31,6 +31,14 @@ app.use('/api/upload', uploadRouter);
 app.use('/api/match', matchRouter);
 app.use('/api/coach', coachRouter);
 
+// Serve static assets in production
+const clientBuildPath = path.join(__dirname, '../client/build');
+app.use(express.static(clientBuildPath));
+
+app.get('*', (req, res) => {
+  res.sendFile(path.join(clientBuildPath, 'index.html'));
+});
+
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
